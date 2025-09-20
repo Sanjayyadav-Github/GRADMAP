@@ -1,0 +1,37 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #020346;
+  background: linear-gradient(
+    180deg,
+    rgba(2, 3, 70, 1) 25%,
+    rgba(3, 4, 94, 1) 30%,
+    rgb(188, 188, 222) 100%
+  );
+  /* mix-blend-mode: luminosity; */
+}
+
+/* .bg2 {
+  background: #00035d;
+  background: linear-gradient(
+    180deg,
+    rgba(0, 3, 93, 0.5) 0%,
+    rgba(255, 255, 255, 1) 100%
+  );
+} */
+
+.glassMorphism {
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  box-shadow: 0 5px 10px rgba(0, 0, 0, 0.5);
+  border-radius: 12px;
+}
+
+
+.gradient-text {
+  @apply bg-clip-text text-transparent bg-gradient-to-br from-[#008fdc] via-[#03045E] to-[#03045E];
+}
